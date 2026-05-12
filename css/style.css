@@ -1,0 +1,12 @@
+.logo img{
+    width: 200px;
+    height: 100px;
+}
+.carousel-item img{
+    object-fit: cover;
+    height: 600px;
+}
+.my-card{
+    width: 70%;
+    margin: auto;
+}
